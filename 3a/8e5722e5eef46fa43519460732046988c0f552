@@ -1,0 +1,21 @@
+README-zh.md
+  s_a9727a20bb8b52::t_c1ea147c7fa2f9 1814
+README.md
+  s_a9727a20bb8b52::t_b69f6570d08a7a 1732
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "3a8e5722e5eef46fa43519460732046988c0f552",
+  "prompts": {},
+  "sessions": {
+    "s_a9727a20bb8b52": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "0609cb72-9894-4a86-aac3-40a18b7450fe",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
